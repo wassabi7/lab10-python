@@ -1,0 +1,35 @@
+# Віртуальне оточення
+../.maksymenko/
+venv/
+.venv/
+ENV/
+
+# PyCharm / IDE
+.idea/
+*.iml
+*.iws
+
+# Python кеш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Docker volumes (великі дані)
+postgres_data/
+pgadmin/
+
+# Тимчасові файли
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Jupyter (якщо буде)
+.ipynb_checkpoints/
+
+# Великі файли
+*.csv
+*.xlsx
+*.png
+*.jpg
